@@ -109,15 +109,12 @@ CREATE DATABASE IF NOT EXISTS sales_store;
 
 ### Configuração da senha
 
-No terminal PowerShell, configure a variável de ambiente:
-
 ```powershell
 $env:MYSQL_PASSWORD = Read-Host "Digite a senha do MySQL" -MaskInput
 ```
 
 A senha do banco de dados não está armazenada diretamente no código-fonte.
 
-A configuração padrão utiliza o usuário root do MySQL e a porta 3306.
 
 ### Executar a aplicação
 
